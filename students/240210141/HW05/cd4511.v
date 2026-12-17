@@ -1,4 +1,3 @@
-`timescale 1ns/1ns
 module cd4511(bcd,le,bi_n,lt_n,seg);
 	input [3:0] bcd;
 	input le;
