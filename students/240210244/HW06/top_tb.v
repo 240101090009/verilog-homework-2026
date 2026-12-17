@@ -1,8 +1,7 @@
 module top_tb;
  reg A,B,C,G1,G2A,G2B;
  wire Y0,Y1,Y2,Y3,Y4,Y5,Y6,Y7;
- ls138 u138(.A(A),.B(B),.C(C),.G1(G1),.G2A(G2A),.G2B(G2B),
- .Y0(Y0),.Y1(Y1),.Y2(Y2),.Y3(Y3),.Y4(Y4),.Y5(Y5),.Y6(Y6),.Y7(Y7));
+ ls138 u138(A,B,C,G1,G2A,G2B,Y0,Y1,Y2,Y3,Y4,Y5,Y6,Y7);
  initial
  begin
      $dumpfile("wave.vcd");
