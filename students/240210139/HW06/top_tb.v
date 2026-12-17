@@ -3,10 +3,13 @@
 module top_tb;
 	reg [2:0] addr;
 	reg G1, G2A, G2B;
+	wire Y0, Y1, Y2, Y3, Y4, Y5, Y6, Y7;
 	wire [7:0] Y;
 	integer i;
 
-	ls138 u_ls138(addr[0], addr[1], addr[2], G1, G2A, G2B, Y);
+	ls138 u_ls138(addr[0], addr[1], addr[2], G1, G2A, G2B, Y0, Y1, Y2, Y3, Y4, Y5, Y6, Y7);
+
+	assign Y = {Y7, Y6, Y5, Y4, Y3, Y2, Y1, Y0};
 
 	initial
 	begin
