@@ -3,12 +3,7 @@ reg [2:0] sel;
 reg G1,G2A,G2B;
 wire Y0,Y1,Y2,Y3,Y4,Y5,Y6,Y7;
 
-ls138 u_ls138(
-    .A(sel[0]), .B(sel[1]), .C(sel[2]),
-    .G1(G1), .G2A(G2A), .G2B(G2B),
-    .Y0(Y0), .Y1(Y1), .Y2(Y2), .Y3(Y3),
-    .Y4(Y4), .Y5(Y5), .Y6(Y6), .Y7(Y7)
-);
+ls138 u_ls138(sel[0], sel[1], sel[2], G1, G2A, G2B, Y0, Y1, Y2, Y3, Y4, Y5, Y6, Y7);
 
 integer i;
 
