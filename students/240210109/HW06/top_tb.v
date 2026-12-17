@@ -1,27 +1,29 @@
-module cd4511_tb;
-    reg D, C, B, A;
-    wire a, b, c, d, e, f, g;
+module top_tb;
+    reg G1, G2A_n, G2B_n, A, B, C;
+    wire Y0_n, Y1_n, Y2_n, Y3_n, Y4_n, Y5_n, Y6_n, Y7_n;
 
-    cd4511 uut (
-        D, C, B, A,
-        a, b, c, d, e, f, g
+    ls138 uut (
+        G1, G2A_n, G2B_n, A, B, C,
+        Y0_n, Y1_n, Y2_n, Y3_n, Y4_n, Y5_n, Y6_n, Y7_n
     );
 
     initial begin
-        $dumpfile("cd4511.vcd");
-        $dumpvars(0, cd4511_tb);
+        $dumpfile("ls138.vcd");
+        $dumpvars(0);
 
-        {D,C,B,A} = 4'd0;  #10;
-        {D,C,B,A} = 4'd1;  #10;
-        {D,C,B,A} = 4'd2;  #10;
-        {D,C,B,A} = 4'd3;  #10;
-        {D,C,B,A} = 4'd4;  #10;
-        {D,C,B,A} = 4'd5;  #10;
-        {D,C,B,A} = 4'd6;  #10;
-        {D,C,B,A} = 4'd7;  #10;
-        {D,C,B,A} = 4'd8;  #10;
-        {D,C,B,A} = 4'd9;  #10;
-        {D,C,B,A} = 4'd10; #10; 
+        {G1,G2A_n,G2B_n} = 3'b000; #10;
+        {G1,G2A_n,G2B_n} = 3'b110; #10;
+        {G1,G2A_n,G2B_n} = 3'b101; #10;
+
+        {G1,G2A_n,G2B_n} = 3'b100;
+        {C,B,A} = 3'd0; #10;
+        {C,B,A} = 3'd1; #10;
+        {C,B,A} = 3'd2; #10;
+        {C,B,A} = 3'd3; #10;
+        {C,B,A} = 3'd4; #10;
+        {C,B,A} = 3'd5; #10;
+        {C,B,A} = 3'd6; #10;
+        {C,B,A} = 3'd7; #10;
 
         $finish;
     end
