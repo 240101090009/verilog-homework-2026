@@ -1,5 +1,4 @@
-`timescale 1ns/1ns
-module top_tb;
+﻿module top_tb;
 	reg [3:0] bcd;
 	reg le;
 	reg bi_n;
