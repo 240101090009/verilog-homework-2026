@@ -10,43 +10,36 @@
 
 > [第一次提交成绩](https://github.com/rosickey/verilog-homework-2026/tree/main/grades/registration-grades.md)
 
-## [第一次作业HW01](https://github.com/rosickey/verilog-homework-2026/tree/main/assignments/HW01)
+## [第一次作业](https://github.com/rosickey/verilog-homework-2026/tree/main/assignments/HW01)
+
+> [HW01成绩](https://github.com/rosickey/verilog-homework-2026/tree/main/grades/HW01-grades.md)
+
+## [第二次作业](https://github.com/rosickey/verilog-homework-2026/tree/main/assignments/HW02)
+
+> [HW02成绩](https://github.com/rosickey/verilog-homework-2026/tree/main/grades/HW02-grades.md)
+
+## [第三次作业](https://github.com/rosickey/verilog-homework-2026/tree/main/assignments/HW03)
+
+> [HW03成绩](https://github.com/rosickey/verilog-homework-2026/tree/main/grades/HW03-grades.md)
+
+## [第四次作业](https://github.com/rosickey/verilog-homework-2026/tree/main/assignments/HW04)
+
+> [HW04成绩](https://github.com/rosickey/verilog-homework-2026/tree/main/grades/HW04-grades.md)
+
+- 前四次作业16周周五（周五17:00）截止提交
+
+## [第五次作业](https://github.com/rosickey/verilog-homework-2026/tree/main/assignments/HW05)
+
+
+## [第六次作业](https://github.com/rosickey/verilog-homework-2026/tree/main/assignments/HW06)
+
+> [HW06成绩](https://github.com/rosickey/verilog-homework-2026/tree/main/grades/HW06-grades.md)
 
 - 1.作业严格按照文件名规则提交！
 - 2.代码风格严格按照课本统一标准。例如，**不能使用“.” .clk这种形式表示参量** **不能使用“.” .clk这种形式表示参量** **不能使用“.” .clk这种形式表示参量**
 - 3.不符合merge合并都已经reverse撤销
 - 4.请严格按照上述要求修改，检查后，再次慎重提交PR
-
-| PR | 学号 | 姓名 | 作业 | 原因 |
-| --- | --- | --- | --- | --- |
-| 198 | 240210203 | 谢紫怡 | HW01 | 作业 PR 不得新增、修改、删除或重命名任何 .student.yml：students/240210203/.student.yml |
-| 200 | 240210243 | 胡结迅 | HW01 | 文件名不在 HW01.allowed_files 列表中（重命名原路径也须符合）：students/240210243/HW01/led.v |
-| 201 | 240210117 | 乐奕子豪 | HW01 | 文件名不在 HW01.allowed_files 列表中（重命名原路径也须符合）：students/240210117/HW01/.gitignore |
-| 202 | 240210239 | 曾鸿艺 | HW01 | 只能修改本人学号目录，禁止修改他人目录或公共文件：CD4017.v |
-| 203 | 240210211 | 李慧如 | HW01 | 文件名不在 HW01.allowed_files 列表中（重命名原路径也须符合）：students/240210211/HW01/top.v |
-| 205 | 240210137 | 洪亦悦 | HW01 | 来源分支必须是本人的九位学号，不能使用 main、patch-1 或 HW01 等分支 |
-| 212 | 240210125 | 郗哲 | HW01 | 未选择的作业目录或非作业路径：students/240210125/.student.yml.txt |
-| 222 | 240210121 | 彭子亮 | HW01 | 文件名不在 HW01.allowed_files 列表中（重命名原路径也须符合）：students/240210121/HW01/report.png.png |
-| 224 | 240210247 | 穆均玮 | HW01 | 文件名不在 HW01.allowed_files 列表中（重命名原路径也须符合）：students/240210247/HW01/led.v |
-| 226 | 240210206 | 朱燕 | HW01 | 文件名不在 HW01.allowed_files 列表中（重命名原路径也须符合）：students/240210206/HW01/CD4017.v |
-| 234 | 240210120 | 张健华 | HW01 | 文件名不在 HW01.allowed_files 列表中（重命名原路径也须符合）：students/240210120/HW01/report.png.png |
-| 248 | 240210235 | 胡志斌 | HW01 | 来源分支必须是本人的九位学号，不能使用 main、patch-1 或 HW01 等分支 |
-| 254 | 240210113 | 刘文琪 | HW01 | 文件名不在 HW01.allowed_files 列表中（重命名原路径也须符合）：students/240210113/HW01/sim |
-| 262 | 240210240 | 游鹏 | HW01 | 文件名不在 HW01.allowed_files 列表中（重命名原路径也须符合）：students/240210240/HW01/CD4017.v |
-| 265 | 240210245 | 占立威 | HW01 | 文件名不在 HW01.allowed_files 列表中（重命名原路径也须符合）：students/240210245/HW01/CD4017.v |
-| 268 | 240210230 | 魏俊杰 | HW01 | 来源分支必须是本人的九位学号，不能使用 main、patch-1 或 HW01 等分支 |
-
-## HW01 未提交
-
-| 学号 | 学号 | 学号 | 学号 |
-| --- | --- | --- | --- |
-| 240210111 | 240210114 | 240210119 | 240210127 |
-| 240210130 | 240210133 | 240210139 | 240210141 |
-| 240210142 | 240210143 | 240210144 | 240210146 |
-| 240210147 | 240210201 | 240210209 | 240210218 |
-| 240210241 |  |  |  |
-
-
+- 5.每个PR提交一次作业
 ## 一、必须遵守的规则
 
 每位同学使用自己的 GitHub 账号、9 位完整学号、学号分支和个人目录。例如，11 专业 1 号学生的学号为 `240201101`：
